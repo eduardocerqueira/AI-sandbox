@@ -31,8 +31,8 @@ See [../docs/getting-started.md](../docs/getting-started.md) and [../CONTRIBUTIN
 <!-- docs-bot:start -->
 ## Current projects (auto-synced)
 
-| Project                     | Language  |
-|-----------------------------|-----------|
+| Project                     | Language |
+|-----------------------------|----------|
 | `go/hf-inference-hello`     | Go-based inference example |
 | `go/hf-sentiment-server`    | Go server for sentiment analysis |
 | `node/hf-inference-hello`   | Node.js inference example |
@@ -41,7 +41,7 @@ See [../docs/getting-started.md](../docs/getting-started.md) and [../CONTRIBUTIN
 | `python/hf-pipeline-hello`  | Python example for pipeline usage |
 | `python/hf-qa-rag`          | Python implementation of RAG for question answering |
 | `python/hf-smolagent-intro` | Introductory project for small agents in Python |
-| `typescript/hf-qa-rag-ui`   | TypeScript UI for question answering with RAG |
+| `typescript/hf-qa-rag-ui`   | TypeScript UI for RAG-based question answering |
 
-_Last synced: 2026-05-25_
+_Last synced: 2026-07-27_
 <!-- docs-bot:end -->
