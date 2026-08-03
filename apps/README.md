@@ -31,17 +31,17 @@ See [../docs/getting-started.md](../docs/getting-started.md) and [../CONTRIBUTIN
 <!-- docs-bot:start -->
 ## Current projects (auto-synced)
 
-| Project                     | Language  |
-|-----------------------------|-----------|
-| `go/hf-inference-hello`     | Go-based inference example |
+| Project                     | Language |
+|-----------------------------|----------|
+| `go/hf-inference-hello`     | Go-based inference demo |
 | `go/hf-sentiment-server`    | Go server for sentiment analysis |
-| `node/hf-inference-hello`   | Node.js inference example |
-| `node/hf-qa-rag-api`        | Node.js API for question answering with RAG |
-| `python/hf-agents-lab`      | Python lab for experimenting with agents |
-| `python/hf-pipeline-hello`  | Python example for pipeline usage |
-| `python/hf-qa-rag`          | Python implementation of RAG for question answering |
+| `node/hf-inference-hello`   | Node.js inference demo |
+| `node/hf-qa-rag-api`        | Node.js API for question answering |
+| `python/hf-agents-lab`      | Python lab for agent-based learning |
+| `python/hf-pipeline-hello`  | Python demo for data processing pipeline |
+| `python/hf-qa-rag`          | Python implementation of RAG for QA |
 | `python/hf-smolagent-intro` | Introductory project for small agents in Python |
 | `typescript/hf-qa-rag-ui`   | TypeScript UI for question answering with RAG |
 
-_Last synced: 2026-05-25_
+_Last synced: 2026-08-03_
 <!-- docs-bot:end -->
